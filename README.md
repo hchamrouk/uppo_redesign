@@ -55,6 +55,6 @@ Les éléments de marque et les contenus d'origine restent la propriété de leu
 
 ## Auteur
 
-Hamza Chamrouk — Étudiant en BTS SIO SLAM
+Hamza Chamrouk — Étudiant en BTS SIO
 
 [GitHub](https://github.com/hchamrouk) · [LinkedIn](https://www.linkedin.com/in/hamza-chamrouk-540010453/)
