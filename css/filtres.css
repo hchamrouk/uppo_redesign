@@ -1,0 +1,82 @@
+/* filtres du catalogue */
+.filtres {
+    border: 0;
+    padding: 0;
+    margin: 0;
+    min-width: 0;
+    position: relative;
+}
+.filtres legend, .filtres > input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+.filtres .chip {
+    cursor: pointer;
+    border-color: var(--line);
+}
+.filtres .result span {
+    display: none;
+}
+#filtre-tout:checked ~ .bar label[for="filtre-tout"] {
+    background: var(--turquoise-fonce);
+    color: var(--paper);
+    border-color: var(--turquoise-fonce);
+}
+#filtre-tout:focus-visible ~ .bar label[for="filtre-tout"] {
+    outline: 3px solid var(--turquoise-fonce);
+    outline-offset: 3px;
+}
+#filtre-tout:checked ~ .result .nb-tout {
+    display: inline;
+}
+#filtre-web:checked ~ .bar label[for="filtre-web"] {
+    background: var(--turquoise-fonce);
+    color: var(--paper);
+    border-color: var(--turquoise-fonce);
+}
+#filtre-web:focus-visible ~ .bar label[for="filtre-web"] {
+    outline: 3px solid var(--turquoise-fonce);
+    outline-offset: 3px;
+}
+#filtre-web:checked ~ .result .nb-web {
+    display: inline;
+}
+#filtre-web:checked ~ .cards .course-card:not(.domaine-web) {
+    display: none;
+}
+#filtre-design:checked ~ .bar label[for="filtre-design"] {
+    background: var(--turquoise-fonce);
+    color: var(--paper);
+    border-color: var(--turquoise-fonce);
+}
+#filtre-design:focus-visible ~ .bar label[for="filtre-design"] {
+    outline: 3px solid var(--turquoise-fonce);
+    outline-offset: 3px;
+}
+#filtre-design:checked ~ .result .nb-design {
+    display: inline;
+}
+#filtre-design:checked ~ .cards .course-card:not(.domaine-design) {
+    display: none;
+}
+#filtre-office:checked ~ .bar label[for="filtre-office"] {
+    background: var(--turquoise-fonce);
+    color: var(--paper);
+    border-color: var(--turquoise-fonce);
+}
+#filtre-office:focus-visible ~ .bar label[for="filtre-office"] {
+    outline: 3px solid var(--turquoise-fonce);
+    outline-offset: 3px;
+}
+#filtre-office:checked ~ .result .nb-office {
+    display: inline;
+}
+#filtre-office:checked ~ .cards .course-card:not(.domaine-office) {
+    display: none;
+}

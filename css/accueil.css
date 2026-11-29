@@ -1,0 +1,259 @@
+/* accueil */
+.hero {
+    display: grid;
+    grid-template-columns: 1.02fr 1fr;
+    gap: 4.2%;
+    align-items: center;
+    padding: 52px 0 42px;
+}
+
+.eyeline,.over {
+    font: 700 .78rem/1.5 Arial,sans-serif;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+}
+
+.eyeline {
+    gap: 9px;
+}
+
+.pin {
+    width: 14px;
+    height: 14px;
+    border: 2px solid;
+    border-radius: 50% 50% 50% 0;
+    transform: rotate(-45deg);
+    position: relative;
+}
+
+.pin:after {
+    content: "";
+    position: absolute;
+    inset: 3px;
+    background: var(--turquoise-fonce);
+    border-radius: 50%;
+}
+
+h1,h2,h3,p,figure {
+    margin: 0;
+}
+
+h1,h2,h3 {
+    line-height: 1.04;
+}
+
+h1,h2 {
+    letter-spacing: -.055em;
+}
+
+h1 {
+    font-size: clamp(3.1rem,5.35vw,5.7rem);
+}
+
+.hero h1 {
+    margin: 22px 0;
+}
+
+.hero em,.display em {
+    font-family: Georgia,serif;
+    font-weight: normal;
+    color: var(--turquoise-fonce);
+    letter-spacing: -.068em;
+}
+
+.intro {
+    font-size: clamp(1rem,1.3vw,1.18rem);
+    max-width: 53ch;
+    color: var(--muted);
+    line-height: 1.55;
+}
+
+.actions {
+    flex-wrap: wrap;
+    margin-top: 24px;
+    gap: 10px;
+}
+
+.media {
+    position: relative;
+    height: clamp(330px,30vw,455px);
+    background: var(--ink);
+    border-radius: 18px;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 57% 50%;
+}
+
+.media:after {
+    content: "";
+    position: absolute;
+    inset: 45% 0 0;
+    background: linear-gradient(transparent,color-mix(in srgb, var(--ink) 74%, transparent));
+    z-index: 0;
+}
+
+.media figcaption {
+    position: absolute;
+    bottom: 20px;
+    left: 22px;
+    color: var(--paper);
+    font-size: .88rem;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.media figcaption:before {
+    content: "";
+    width: 18px;
+    height: 1px;
+    background: var(--paper);
+}
+
+.spark {
+    position: absolute;
+    right: 18px;
+    top: 20px;
+    width: 63px;
+    height: 63px;
+    transform: rotate(12deg);
+    z-index: 1;
+}
+
+.spark i {
+    position: absolute;
+    left: 43%;
+    height: 100%;
+    width: 14%;
+    border-radius: 4px;
+    background: var(--turquoise);
+}
+
+.spark i:nth-child(2) {
+    transform: rotate(45deg);
+}
+
+.spark i:nth-child(3) {
+    transform: rotate(90deg);
+}
+
+.spark i:nth-child(4) {
+    transform: rotate(135deg);
+}
+
+.facts {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    border-block: 1px solid var(--line);
+    padding: 19px 0;
+    gap: 18px;
+}
+
+.facts span {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: var(--muted);
+    font-size: .94rem;
+}
+
+.facts span+span {
+    border-left: 1px solid var(--line);
+    padding-left: 8%;
+}
+
+.facts b {
+    font-size: clamp(1.4rem,2.4vw,2.3rem);
+    color: var(--ink);
+    letter-spacing: -.06em;
+    line-height: 1;
+}
+
+.section {
+    padding: 50px 0;
+}
+
+.sectiontop {
+    justify-content: space-between;
+    align-items: end;
+    margin: 9px 0 22px;
+}
+
+.sectiontop a {
+    font-size: .94rem;
+}
+
+.over {
+    display: block;
+    color: var(--turquoise-fonce);
+}
+
+h2 {
+    font-size: clamp(2.35rem,3.7vw,3.55rem);
+}
+
+h3 {
+    font-size: 1.45rem;
+    letter-spacing: -.035em;
+}
+
+.domains,.cards {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 16px;
+}
+
+.domain {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 144px;
+    border-radius: 14px;
+    padding: 26px;
+
+    text-decoration: none;
+    
+    border: 1px solid var(--line);
+}
+
+.domain h3 {
+    margin: 0 0 8px;
+    font-size: 1.65rem;
+}
+
+.domain small,.card small {
+    font-size: .9rem;
+}
+
+.split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 6%;
+    border-top: 1px solid var(--line);
+}
+
+.split img {
+    width: 100%;
+    height: 290px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+.split p {
+    margin: 18px 0;
+}
+
+/* plus de logos dans les domaines */
+.domain .glyph {
+    display: none;
+}

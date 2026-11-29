@@ -1,0 +1,114 @@
+/* liens et boutons */
+.button, .chip, .mobile-menu summary, button.primary {
+    text-decoration: none;
+    transition: background-color .18s ease, border-color .18s ease, color .18s ease, filter .18s ease;
+}
+
+.button.primary, button.primary {
+    background: var(--turquoise-fonce);
+    border: 1px solid var(--turquoise-fonce);
+    color: var(--paper);
+}
+
+.button.secondary, .chip, .mobile-menu summary {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    color: var(--ink);
+}
+
+/* cartes cliquables */
+a.card, a.domain {
+    text-decoration: none;
+    transition: background-color .18s ease, border-color .18s ease;
+}
+
+/* faq et financements */
+details:not(.mobile-menu) {
+    padding: 0;
+    overflow: hidden;
+    transition: border-color .18s ease;
+}
+
+summary {
+    list-style: none;
+}
+summary::-webkit-details-marker {
+    display: none;
+}
+summary::marker {
+    content: "";
+}
+
+details:not(.mobile-menu) > summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 17px 20px;
+    transition: background-color .18s ease, color .18s ease;
+}
+
+details:not(.mobile-menu) > summary::after {
+    content: "+" / "";
+    font-size: 1.4rem;
+    line-height: 1;
+    font-weight: normal;
+    color: var(--turquoise-fonce);
+    flex-shrink: 0;
+}
+
+details:not(.mobile-menu)[open] > summary::after {
+    content: "−" / "";
+}
+
+details:not(.mobile-menu)[open] {
+    border-color: var(--turquoise-fonce);
+}
+
+details:not(.mobile-menu)[open] > summary {
+    color: var(--turquoise-fonce);
+    border-bottom: 1px solid var(--line);
+}
+
+details:not(.mobile-menu) > :not(summary) {
+    margin: 0;
+    padding: 16px 20px 20px;
+}
+
+details:not(.mobile-menu) > ul,
+details:not(.mobile-menu) > ol {
+    padding-left: 40px;
+}
+
+/* survol uniquement avec une souris */
+@media (hover: hover) {
+    a:not(.button, .brand, .card, .domain, .skip):hover {
+        text-decoration: underline;
+        text-underline-offset: 4px;
+    }
+
+    .button.secondary:hover, .chip:hover, .mobile-menu summary:hover,
+    details:not(.mobile-menu) > summary:hover, a.card:hover, a.domain:hover {
+        background: var(--turquoise-clair);
+        border-color: var(--turquoise-fonce);
+    }
+
+    .button.primary:hover, button.primary:hover {
+        background: var(--turquoise-fonce);
+        border-color: var(--turquoise-fonce);
+        color: var(--paper);
+        filter: brightness(.92);
+    }
+}
+
+/* pas de soulignement sur les blocs cliquables */
+a.button, a.card, a.domain,
+a.button:hover, a.card:hover, a.domain:hover {
+    text-decoration: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+    }
+}

@@ -1,0 +1,20 @@
+/* menu mobile sans js */
+.mobile-menu { display:none; }
+.course-card { display:grid; min-width:0; }
+
+@media (max-width:740px) {
+    .desktop-menu { display:none; }
+    .mobile-menu { display:block; padding:0; background:none; border:0; }
+    .mobile-menu summary { padding:8px 14px; border:1px solid var(--ink); border-radius:9px; }
+    .mobile-menu[open] nav { display:grid; gap:0; }
+}
+
+.mobile-menu summary {
+    list-style: none;
+}
+.mobile-menu summary::-webkit-details-marker {
+    display: none;
+}
+.mobile-menu summary::marker {
+    content: "";
+}
